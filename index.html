@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>College Timetable Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>College Timetable Simulator</h1>
+
+        <div class="input-section">
+            <label>Number of Classes: </label>
+            <input type="number" id="numClasses" min="1" max="20">
+            <button class="btn" onclick="createForm()">Create Form</button>
+        </div>
+
+        <form id="classForm" class="input-section"></form>
+
+        <div class="input-section">
+            <label>Scheduling Algorithm:</label>
+            <select id="algorithm">
+        <option value="1">FCFS</option>
+        <option value="2">SJF</option>
+        <option value="3">Priority</option>
+      </select>
+            <button class="btn" onclick="runSimulation()">Run Simulation</button>
+        </div>
+
+        <h2>Schedule</h2>
+        <table id="resultTable">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Start</th>
+                    <th>Duration</th>
+                    <th>Priority</th>
+                    <th>Waiting</th>
+                    <th>End</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
